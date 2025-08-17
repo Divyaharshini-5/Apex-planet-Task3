@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Advanced Styling and JavaScript</h1>
+  </header>
+
+  <!-- Responsive Design Example -->
+  <section class="responsive-section">
+    <h2>Responsive Design Example</h2>
+    <p>This section changes color and layout based on screen size.</p>
+  </section>
+
+  <!-- Interactive Quiz -->
+  <section class="quiz-section">
+    <h2>Interactive Quiz</h2>
+    <p>What is the capital of France?</p>
+    <button onclick="checkAnswer('Paris')">Paris</button>
+    <button onclick="checkAnswer('London')">London</button>
+    <p id="quiz-result"></p>
+  </section>
+
+  <!-- Fetch API Data -->
+  <section class="api-section">
+    <h2>Random Joke from API</h2>
+    <button id="joke-btn">Get Joke</button>
+    <p id="joke"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
